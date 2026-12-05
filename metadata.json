@@ -1,0 +1,6 @@
+{
+  "name": "Di sản Bưu điện Thành phố Hồ Chí Minh",
+  "description": "Chuyên khảo biên tập 6 chương giới thiệu lịch sử, kiến trúc và công tác bảo tồn Bưu điện Trung tâm Thành phố Hồ Chí Minh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

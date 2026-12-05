@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-parchment: #F5EFE4;
+  --color-ivory: #FAF6ED;
+  --color-limestone: #EAE1D0;
+  --color-espresso: #241B12;
+  --color-umber: #5C4B3B;
+  --color-taupe: #826E5A;
+  --color-amber-bronze: #8E5B20;
+  --color-ochre-gold: #B8863B;
+  --color-hairline: #D9CEBC;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5EFE4;
+    color: #241B12;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  ::selection {
+    background-color: rgba(142, 91, 32, 0.18);
+    color: #241B12;
+  }
+
+  :focus-visible {
+    outline: 2px solid #8E5B20;
+    outline-offset: 2px;
+  }
+}
+
+.editorial-dropcap::first-letter {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 3.35rem;
+  font-weight: 600;
+  line-height: 0.85;
+  float: left;
+  margin-right: 0.75rem;
+  margin-top: 0.25rem;
+  color: #8E5B20;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
